@@ -17,8 +17,8 @@ I'm Director and Principal Unity Engineer at [Ocean View Games](https://oceanvie
 
 ## Open source
 
-- [unity-mobile-performance-architecture](https://github.com/David-Edgecombe/unity-mobile-performance-architecture): Unity components for stable frame rates on iOS and Android, covering memory, battery and thermal management
-- [educational-gamification-systems-unity](https://github.com/David-Edgecombe/educational-gamification-systems-unity): Unity components for educational games, covering learning-outcome tracking, adaptive difficulty and WebGL memory optimisation
+- [unity-mobile-performance-architecture](https://github.com/Ocean-View-Games/unity-mobile-performance-architecture): Unity components for stable frame rates on iOS and Android, covering memory, battery and thermal management
+- [educational-gamification-systems-unity](https://github.com/Ocean-View-Games/educational-gamification-systems-unity): Unity components for educational games, covering learning-outcome tracking, adaptive difficulty and WebGL memory optimisation
 
 ## Writing
 
