@@ -1,64 +1,31 @@
-# David Edgecombe
+# Hi, I'm David 👋
 
-**Director & Principal Unity Engineer at [Ocean View Games](https://github.com/Ocean-View-Games)**
-
-I’m a Unity developer and technical founder specialising in C#, game architecture, optimisation and solving difficult engineering problems.
-
-I founded [Ocean View Games](https://oceanviewgames.co.uk) to build games and interactive products, improve existing projects, and provide experienced technical support to studios and organisations.
-
-Previously, I worked at **Jagex on RuneScape Mobile**, helping adapt the long-running PC game for iOS and Android. My work included reworking interface systems for different screen sizes, aspect ratios and UI scaling, alongside close collaboration with UI and UX teams.
-
-Before Jagex, I developed educational games at **Fish in a Bottle**, including projects for organisations such as the **Museum of London** and **Cambridge University Press**.
+I'm Director and Principal Unity Engineer at [Ocean View Games](https://oceanviewgames.co.uk), a small UK studio I founded in 2020. I've been making games for 12 years, and these days I mostly work in Unity and C#.
 
 ## What I work on
 
-* Unity and C# architecture
-* Gameplay systems and tools
-* Mobile optimisation and performance profiling
-* Existing-project rescue and technical problem-solving
-* Porting and legacy modernisation
-* Prototyping and technical discovery
-* Development tooling and reusable systems
+- **Unity architecture:** project structure and systems that hold up once a game is in production
+- **Mobile performance:** profiling, memory, thermal and battery work, and getting frame rates stable on real devices
+- **Porting and upgrades:** moving games to mobile, and taking older projects up to Unity 6
+- **Multiplayer:** server-authoritative netcode with FishNet
 
-## Selected work
+## Background
 
-### [Domi Online](https://oceanviewgames.co.uk/case-studies/domi-online-unity-mmo)
+- **Ocean View Games (2020 to now):** lead engineering on Domi Online, a Unity MMORPG built on FishNet, plus mobile ports, Unity 6 upgrades and educational games for studios and institutions.
+- **Jagex (2017 to 2019):** Technical Developer. I worked on RuneScape and then, from 2018, on the RuneScape Mobile team, mostly on the mobile UI and HUD.
+- **Educational games agency (2014 to 2017):** educational and interactive projects for institutional clients. I was sole developer on the Flash-to-HTML5 rebuild of the Great Fire of London game for the Museum of London.
 
-Lead Developer on a large-scale 3D RPG. I led the development team, technical architecture and engineering delivery across gameplay, optimisation and multiplayer systems.
+## Open source
 
-### [RuneScape Mobile](https://oceanviewgames.co.uk/case-studies/mobile-game-porting-ui-optimization)
-
-Developer at Jagex working on the mobile adaptation of RuneScape, including UI scaling, responsive interfaces and the transition from desktop-first interaction to mobile.
-
-### [Fire of London](https://oceanviewgames.co.uk/case-studies/educational-game-modernization-fire-of-london)
-
-Modernisation of an educational game originally created for the Museum of London, bringing legacy Flash content onto modern web technology.
-
-## Current stack
-
-`Unity` · `C#` · `Unity 6` · `URP` · `Addressables` · `WebGL` · `PlayFab`
-
-I also work across profiling, build pipelines, platform integrations and the tooling required to make development teams faster and projects easier to maintain.
+- [unity-mobile-performance-architecture](https://github.com/David-Edgecombe/unity-mobile-performance-architecture): Unity components for stable frame rates on iOS and Android, covering memory, battery and thermal management
+- [educational-gamification-systems-unity](https://github.com/David-Edgecombe/educational-gamification-systems-unity): Unity components for educational games, covering learning-outcome tracking, adaptive difficulty and WebGL memory optimisation
 
 ## Writing
 
-I write about Unity development, optimisation, architecture and lessons from real-world projects:
+I write about Unity, mobile performance and porting on the [Ocean View Games blog](https://oceanviewgames.co.uk/blog), cross-posted to [DEV.to](https://dev.to/oceanviewgames).
 
-* [Ocean View Games Blog](https://oceanviewgames.co.uk/blog)
-* [DEV Community](https://dev.to/oceanviewgames)
+## Get in touch
 
-## Ocean View Games
+Need senior Unity help on a project? Email [info@oceanviewgames.co.uk](mailto:info@oceanviewgames.co.uk) or visit [oceanviewgames.co.uk/contact](https://oceanviewgames.co.uk/contact).
 
-Ocean View Games is a UK-based, engineering-led game development studio working with studios, publishers, organisations and brands.
-
-We provide:
-
-* Game development
-* Co-development
-* Unity engineering
-* Optimisation and technical support
-* Porting and modernisation
-* Prototyping and technical discovery
-* Educational and serious games
-
-🌐 [oceanviewgames.co.uk](https://oceanviewgames.co.uk)
+[Ocean View Games](https://github.com/Ocean-View-Games) · [LinkedIn](https://www.linkedin.com/company/ocean-view-games)
